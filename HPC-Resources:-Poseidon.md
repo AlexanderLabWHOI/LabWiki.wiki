@@ -2,7 +2,7 @@
 
 When you start at WHOI you should be automatically assigned a username that will grant you access to WHOI's shared HPC resource: Poseidon. When you arrive check with Harriet to make sure that you get properly added to the Alexander Lab shared directory. More information on Poseidon can be found here: https://whoi-it.whoi.edu/resources/.
 
-To access Poseidon you need to be either connected to a WHOI network (e.g. Arctic or LAN) or, if you are off campus, you will need to set up a remote access through /[VPN](https://whoi-it.whoi.edu/networking/is-vpn-account-guideline/) prior to logging onto Poseidon. To setup VPN and DUO account follow [this guide](https://whoi-it.whoi.edu/wiki/network/access-whoinet-through-your-internet-service-provider/). \
+To access Poseidon you need to be either connected to a WHOI network (e.g. Arctic or LAN) or, if you are off campus, you will need to set up a remote access through [VPN](https://whoi-it.whoi.edu/networking/is-vpn-account-guideline/) prior to logging onto Poseidon. To setup VPN and DUO account follow [this guide](https://whoi-it.whoi.edu/wiki/network/access-whoinet-through-your-internet-service-provider/). 
 
 If you have problems setting up your remote access or logging on to Poseidon contact the helpdesk (x2439). 
 
